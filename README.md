@@ -9,6 +9,8 @@ README
 
 ## サービスURL
 https://mayomayo-step.com
+※現在はこちらから
+https://mayomayo-step.onrender.com/
 
 ## 入力画面
 ![入力画面](https://gyazo.com/eef9431f808fe57ea32d611ba8ac6bdb.png)
